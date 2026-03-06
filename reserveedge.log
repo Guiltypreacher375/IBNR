@@ -1,0 +1,21 @@
+2026-03-06 19:07:53,417 - __main__ - INFO - Database initialized successfully
+2026-03-06 19:07:53,420 - __main__ - INFO - ReserveEdge Engine initialized
+2026-03-06 19:07:53,424 - __main__ - INFO - Starting ReserveEdge system
+2026-03-06 19:07:53,516 - __main__ - INFO - Built development triangle: (0, 0)
+2026-03-06 19:07:53,516 - __main__ - INFO - Calculating reserves using ChainLadder
+2026-03-06 19:07:53,517 - __main__ - ERROR - Error calculating reserves: single positional indexer is out-of-bounds
+2026-03-06 19:07:53,518 - __main__ - ERROR - Fatal error: single positional indexer is out-of-bounds
+2026-03-06 19:08:53,101 - __main__ - INFO - Database initialized successfully
+2026-03-06 19:08:53,103 - __main__ - INFO - ReserveEdge Engine initialized
+2026-03-06 19:08:53,104 - __main__ - INFO - Starting ReserveEdge system
+2026-03-06 19:08:53,153 - __main__ - INFO - Built development triangle: (0, 0)
+2026-03-06 19:08:53,163 - __main__ - INFO - Calculating reserves using ChainLadder
+2026-03-06 19:08:53,166 - __main__ - ERROR - Error calculating reserves: single positional indexer is out-of-bounds
+2026-03-06 19:08:53,168 - __main__ - ERROR - Fatal error: single positional indexer is out-of-bounds
+2026-03-06 19:09:19,907 - __main__ - INFO - Database initialized successfully
+2026-03-06 19:09:19,908 - __main__ - INFO - ReserveEdge Engine initialized
+2026-03-06 19:09:19,909 - __main__ - INFO - Starting ReserveEdge system
+2026-03-06 19:09:19,926 - __main__ - INFO - Built development triangle: (0, 0)
+2026-03-06 19:09:19,933 - __main__ - INFO - Calculating reserves using ChainLadder
+2026-03-06 19:09:19,933 - __main__ - ERROR - Error calculating reserves: single positional indexer is out-of-bounds
+2026-03-06 19:09:19,934 - __main__ - ERROR - Fatal error: single positional indexer is out-of-bounds
